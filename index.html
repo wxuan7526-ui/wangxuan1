@@ -1,0 +1,671 @@
+<!DOCTYPE HTML>
+<!--
+	Massively by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Massively by HTML5 UP</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper" class="fade-in">
+
+				<!-- Intro -->
+					<div id="intro">
+						<h1>This is<br />
+						我们的摄影作品集</h1>
+						<p>Vivimos libres, amamos y recordamos cada instante designed by <a href="https://twitter.com/wxuan7526">@wxuan7526</a></p>
+						<ul class="actions">
+							<li><a href="#header" class="button icon solid solo fa-arrow-down scrolly">Continue</a></li>
+						</ul>
+					</div>
+
+				<!-- Header -->
+					<header id="header">
+						<a href="index.html" class="logo">煊煊&&歆歆</a>
+					</header>
+
+				<!-- Nav -->
+					<nav id="nav">
+						<ul class="links">
+							<li class="active"><a href="index.html">光影记忆</a></li>
+							<li><a href="generic.html">Generic Page</a></li>
+							<li><a href="elements.html">Elements Reference</a></li>
+						</ul>
+						<ul class="icons">
+							<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
+							<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
+							<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+							<li><a href="#" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+						</ul>
+					</nav>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Featured Post -->
+							<article class="post featured">
+								<header class="major">
+									<span class="date">July 14,2025 - forever</span>
+									<h2 class="dreamy-title">用镜头记录<br />我们的光影与故事</h2>
+									<p class="color-lines">
+                                     <span class="line line1">光与影的交织，构成了我们记录世界的方式。</span>
+                                     <span class="line line2">每一帧定格，都是情感的流动。</span>
+                                     <span class="line line3">愿这些画面，与彼此分享生活的温度。</span>
+                                    </p>
+								</header>
+							
+
+								<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>炫酷照片轮播</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: url('file:///C:/Users/Administrator/Desktop/%E7%85%A7%E7%89%87/a8d143b87e9fc1f9bb434781a25700d5.jpg') center/cover no-repeat fixed;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+        
+        .carousel-container {
+            max-width: 1300px;
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+        }
+        
+        .carousel-title {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+            background: linear-gradient(90deg, #ff6b6b, #ffa36c, #ffde7d, #a3de83, #6a98f0, #a594f9);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+            animation: titleGlow 3s infinite alternate;
+        }
+        
+        @keyframes titleGlow {
+            0% { filter: drop-shadow(0 0 5px rgba(255, 107, 107, 0.5)); }
+            25% { filter: drop-shadow(0 0 5px rgba(255, 163, 108, 0.5)); }
+            50% { filter: drop-shadow(0 0 5px rgba(255, 222, 125, 0.5)); }
+            75% { filter: drop-shadow(0 0 5px rgba(163, 222, 131, 0.5)); }
+            100% { filter: drop-shadow(0 0 5px rgba(106, 152, 240, 0.5)); }
+        }
+        
+        .carousel {
+            display: flex;
+            transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            height: 780px;
+        }
+        
+        .carousel-item {
+            min-width: 100%;
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+        }
+        
+        .carousel-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            filter: brightness(0.9);
+            transition: filter 0.5s ease;
+        }
+        
+        .carousel-item.active img {
+            filter: brightness(1);
+        }
+        
+        .carousel-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+            padding: 30px 20px 20px;
+            transform: translateY(10px);
+            opacity: 0;
+            transition: all 0.5s ease;
+        }
+        
+        .carousel-item.active .carousel-caption {
+            transform: translateY(0);
+            opacity: 1;
+        }
+        
+        .carousel-caption h3 {
+            font-size: 1.5rem;
+            margin-bottom: 8px;
+            color: #ffde7d;
+            text-shadow: 0 0 10px rgba(255, 222, 125, 0.5);
+        }
+        
+        .carousel-caption p {
+            font-size: 1rem;
+            line-height: 1.5;
+            color: #f0f0f0;
+        }
+        
+        .carousel-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border: none;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        .carousel-btn:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-50%) scale(1.1);
+        }
+        
+        .prev {
+            left: 20px;
+        }
+        
+        .next {
+            right: 20px;
+        }
+        
+        .carousel-indicators {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+            gap: 15px;
+        }
+        
+        .indicator {
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .indicator::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, #ff6b6b, #ffa36c, #ffde7d, #a3de83, #6a98f0, #a594f9);
+            transition: left 0.3s ease;
+        }
+        
+        .indicator.active::before {
+            left: 0;
+        }
+        
+        .indicator.active {
+            transform: scale(1.2);
+            box-shadow: 0 0 10px currentColor;
+        }
+        
+        .indicator:nth-child(1).active { color: #ff6b6b; }
+        .indicator:nth-child(2).active { color: #ffa36c; }
+        .indicator:nth-child(3).active { color: #ffde7d; }
+        .indicator:nth-child(4).active { color: #6a98f0; }
+        
+        .progress-bar {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #ff6b6b, #ffa36c, #ffde7d, #a3de83, #6a98f0, #a594f9);
+            width: 0%;
+            transition: width 0.3s ease;
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .carousel {
+                height: 400px;
+            }
+            
+            .carousel-title {
+                font-size: 2rem;
+            }
+            
+            .carousel-btn {
+                width: 50px;
+                height: 50px;
+                font-size: 1.2rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .carousel {
+                height: 300px;
+            }
+            
+            .carousel-title {
+                font-size: 1.8rem;
+            }
+            
+            .carousel-btn {
+                width: 40px;
+                height: 40px;
+                font-size: 1rem;
+            }
+            
+            .carousel-caption {
+                padding: 20px 15px 15px;
+            }
+            
+            .carousel-caption h3 {
+                font-size: 1.3rem;
+            }
+            
+            .carousel-caption p {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="carousel-container">
+        <h1 class="carousel-title">我们的光影记忆</h1>
+        
+        <div class="carousel">
+            <div class="carousel-item active">
+                <img src="file:///C:/Users/Administrator/Desktop/%E7%85%A7%E7%89%87/aed4c07008a407c9ca0ad0d525524c44.jpg" alt="波哥大的下午">
+                <div class="carousel-caption">
+                    <h3>波哥大的相遇</h3>
+                    <p>波哥大的下午，我们的故事开始了</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="file:///C:/Users/Administrator/Desktop/%E7%85%A7%E7%89%87/69d5e4402f59867af3d09f87152c07a2.jpg" alt="简单幸福">
+                <div class="carousel-caption">
+                    <h3>平凡的幸福</h3>
+                    <p>在简单的生活中发现不简单的幸福</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="file:///C:/Users/Administrator/Desktop/%E7%85%A7%E7%89%87/77ca0f01975e7058c26059776257f1b8.jpg" alt="珍贵时刻">
+                <div class="carousel-caption">
+                    <h3>珍藏瞬间</h3>
+                    <p>每一个值得纪念的瞬间都被镜头珍藏</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="file:///C:/Users/Administrator/Desktop/%E7%85%A7%E7%89%87/7a3bfd212cca8479244fce9c3723b943.jpg" alt="北京记忆">
+                <div class="carousel-caption">
+                    <h3>北京篇章</h3>
+                    <p>属于我们的独家记忆--北京篇</p>
+                </div>
+            </div>
+        </div>
+        
+        <button class="carousel-btn prev">&#10094;</button>
+        <button class="carousel-btn next">&#10095;</button>
+        
+        <div class="carousel-indicators">
+            <div class="indicator active"></div>
+            <div class="indicator"></div>
+            <div class="indicator"></div>
+            <div class="indicator"></div>
+        </div>
+        
+        <div class="progress-bar"></div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const carousel = document.querySelector('.carousel');
+            const items = document.querySelectorAll('.carousel-item');
+            const prevBtn = document.querySelector('.prev');
+            const nextBtn = document.querySelector('.next');
+            const indicators = document.querySelectorAll('.indicator');
+            const progressBar = document.querySelector('.progress-bar');
+            
+            let currentIndex = 0;
+            const totalItems = items.length;
+            let autoSlideInterval;
+            
+            // 更新轮播图
+            function updateCarousel() {
+                carousel.style.transform = `translateX(-${currentIndex * 100}%)`;
+                
+                // 更新激活状态
+                items.forEach((item, index) => {
+                    item.classList.toggle('active', index === currentIndex);
+                });
+                
+                // 更新指示器
+                indicators.forEach((indicator, index) => {
+                    indicator.classList.toggle('active', index === currentIndex);
+                });
+                
+                // 更新进度条
+                progressBar.style.width = `${((currentIndex + 1) / totalItems) * 100}%`;
+            }
+            
+            // 下一张
+            function nextSlide() {
+                currentIndex = (currentIndex + 1) % totalItems;
+                updateCarousel();
+            }
+            
+            // 上一张
+            function prevSlide() {
+                currentIndex = (currentIndex - 1 + totalItems) % totalItems;
+                updateCarousel();
+            }
+            
+            // 跳转到指定幻灯片
+            function goToSlide(index) {
+                currentIndex = index;
+                updateCarousel();
+                resetAutoSlide();
+            }
+            
+            // 重置自动轮播
+            function resetAutoSlide() {
+                clearInterval(autoSlideInterval);
+                autoSlideInterval = setInterval(nextSlide, 5000);
+            }
+            
+            // 事件监听
+            nextBtn.addEventListener('click', () => {
+                nextSlide();
+                resetAutoSlide();
+            });
+            
+            prevBtn.addEventListener('click', () => {
+                prevSlide();
+                resetAutoSlide();
+            });
+            
+            indicators.forEach((indicator, index) => {
+                indicator.addEventListener('click', () => {
+                    goToSlide(index);
+                });
+            });
+            
+            // 触摸滑动支持
+            let startX = 0;
+            let endX = 0;
+            
+            carousel.addEventListener('touchstart', (e) => {
+                startX = e.touches[0].clientX;
+            });
+            
+            carousel.addEventListener('touchend', (e) => {
+                endX = e.changedTouches[0].clientX;
+                handleSwipe();
+            });
+            
+            function handleSwipe() {
+                const diff = startX - endX;
+                if (Math.abs(diff) > 50) { // 最小滑动距离
+                    if (diff > 0) {
+                        nextSlide();
+                    } else {
+                        prevSlide();
+                    }
+                    resetAutoSlide();
+                }
+            }
+            
+            // 启动自动轮播
+            resetAutoSlide();
+            
+            // 鼠标悬停暂停
+            carousel.addEventListener('mouseenter', () => {
+                clearInterval(autoSlideInterval);
+            });
+            
+            carousel.addEventListener('mouseleave', () => {
+                resetAutoSlide();
+            });
+        });
+    </script>
+</body>
+</html>
+
+
+    
+    <ul class="actions special">
+        <li><a href="#" class="button large">Full story</a></li>
+    </ul>
+							</article>
+
+						<!-- Posts -->
+							<section class="posts">
+								<article>
+									<header>
+										<span class="date">July 17, 2025</span>
+										<h2><a href="#">《好东西》<br />
+										很好看！</a></h2>
+									</header>
+									<a href="#" class="image fit"><img src="file:///C:/Users/Administrator/Desktop/%E7%85%A7%E7%89%87/c6d92cbdc5f5875094fe8637c29fa7a8.jpg" alt="" /></a>
+									<p></p>
+									
+								</article>
+								<article>
+									
+                                   <header>
+                                       <span class="date">July 19, 2025</span>
+                                       <h2><a href="#">Cerro de Monserrate<br />
+                                       波哥大最高的山 最勇敢的爱</a></h2>
+</header>
+
+<!-- 简单四宫格 -->
+<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 1.5rem 0; height: 250px;">
+    <img src="file:///C:/Users/Administrator/Desktop/%E7%85%A7%E7%89%87/9f5a78cbb4e199f4324b3ab2fbf61100.jpg" alt="照片1" style="width: 100%; height: 100%; object-fit: cover; border-radius: 5px;" />
+    <img src="file:///C:/Users/Administrator/Desktop/%E7%85%A7%E7%89%87/8b2912123019720f7a0a8fdfb203ea8f.jpg" alt="照片2" style="width: 100%; height: 100%; object-fit: cover; border-radius: 5px;" />
+    <img src="file:///C:/Users/Administrator/Desktop/%E7%85%A7%E7%89%87/a09699b68e441b91f1b47cba1a169314.jpg" alt="照片3" style="width: 100%; height: 100%; object-fit: cover; border-radius: 5px;" />
+    <img src="file:///C:/Users/Administrator/Desktop/%E7%85%A7%E7%89%87/41165b1b58737fcab243f835e1c607fb.jpg" alt="照片4" style="width: 100%; height: 100%; object-fit: cover; border-radius: 5px;" />
+</div>
+
+<p></p>
+<p></p>
+
+
+
+
+								</article>
+								<article>
+									<header>
+    <span class="date">July 20, 2025</span>
+    <h2><a href="#">咖啡庄园纪实</a></h2>
+</header>
+
+<!-- 简单四宫格 -->
+<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 1.5rem 0; height: 200px;">
+    <img src="file:///C:/Users/Administrator/Desktop/%E7%85%A7%E7%89%87/ed8db82a452d569b4ec1514ed3e36d76.jpg" alt="咖啡庄园1" style="width: 90%; height: 90%; object-fit: cover; border-radius: 5px;" />
+    <img src="file:///C:/Users/Administrator/Desktop/%E7%85%A7%E7%89%87/917c324023a2d628309eea5bdba3cfa9.jpg" alt="咖啡庄园2" style="width: 90%; height: 90%; object-fit: cover; border-radius: 5px;" />
+    <img src="file:///C:/Users/Administrator/Desktop/%E7%85%A7%E7%89%87/de64b22ba7b053a2619e0523ab4da2de.jpg" alt="咖啡庄园3" style="width: 90%; height: 90%; object-fit: cover; border-radius: 5px;" />
+    <img src="file:///C:/Users/Administrator/Desktop/%E7%85%A7%E7%89%87/c59118a45d5924e3f35df516b0487033.jpg" alt="咖啡庄园4" style="width: 90%; height: 90%; object-fit: cover; border-radius: 5px;" />
+</div>
+
+<p></p>
+
+
+</article>
+<article>
+    <header>
+										<span class="date">July 21, 2025</span>
+<h2><a href="#">我们的晴天</a></h2>
+</header>
+
+<!-- 使用与图片相同的高度 -->
+<a href="#" class="image fit" style="display: block; height: 500px; overflow: hidden; border-radius: 8px;">
+    <video 
+        controls 
+        style="width: 100%; height: 100%; object-fit: cover;"
+        poster="file:///C:/Users/Administrator/Desktop/%E7%85%A7%E7%89%87/b3d821c06af0a8fd3774118a85824cc6.mp4">
+        <source src="file:///C:/Users/Administrator/Desktop/%E7%85%A7%E7%89%87/b3d821c06af0a8fd3774118a85824cc6.mp4" type="video/mp4">
+        您的浏览器不支持视频播放
+    </video>
+</a>
+
+<p></p>
+
+</article>
+<article>
+									<header>
+    <span class="date">July 22, 2025</span>
+    <h2><a href="#">歆歆办理行李<br />
+    果果观望</a></h2>
+</header>
+
+<!-- 最简单的二宫格 -->
+<div style="display: flex; gap: 10px; margin: 1.5rem 0;">
+    <img src="file:///C:/Users/Administrator/Desktop/%E7%85%A7%E7%89%87/e0eab2cd710ef3922fbc9f774f0ef9ba.jpg" alt="歆歆办理行李" style="width: 100%; height: 400px; object-fit: cover;" />
+    <img src="file:///C:/Users/Administrator/Desktop/%E7%85%A7%E7%89%87/a44460b408048d96f4d34486e3d6222e.jpg" alt="果果观望" style="width: 100%; height: 400px; object-fit: cover;" />
+</div>
+
+
+
+<ul class="actions special">
+    <li><a href="#" class="button">Full Story</a></li>
+</ul>
+</article>
+<article>
+									<header>
+    <span class="date">July 23, 2025</span>
+    <h2><a href="#">Sushigozen &&<br />
+    GYM</a></h2>
+</header>
+
+<!-- 最简单的二宫格 -->
+<div style="display: flex; gap: 10px; margin: 1.5rem 0;">
+    <img src="file:///C:/Users/Administrator/Desktop/%E7%85%A7%E7%89%87/199af4606b52d555829d822fa78aaa20.jpg" alt="照片1" style="width: 100%; height: 400px; object-fit: cover;" />
+    <img src="file:///C:/Users/Administrator/Desktop/%E7%85%A7%E7%89%87/ddccc29a47f5067ef6053c3b173b28a0.jpg" alt="照片2" style="width: 100%; height: 400px; object-fit: cover;" />
+</div>
+
+<p></p>
+
+<ul class="actions special">
+    <li><a href="#" class="button">Full Story</a></li>
+</ul>
+</article>
+								</article>
+							</section>
+
+						<!-- Footer -->
+							<footer>
+								<div class="pagination">
+									<!--<a href="#" class="previous">Prev</a>-->
+									<a href="#" class="page active">1</a>
+									<a href="#" class="page">2</a>
+									<a href="#" class="page">3</a>
+									<span class="extra">&hellip;</span>
+									<a href="#" class="page">8</a>
+									<a href="#" class="page">9</a>
+									<a href="#" class="page">10</a>
+									<a href="#" class="next">Next</a>
+								</div>
+							</footer>
+
+					</div>
+
+				<!-- Footer -->
+					<footer id="footer">
+						<section>
+							<form method="post" action="#">
+								<div class="fields">
+									<div class="field">
+										<label for="name">Name</label>
+										<input type="text" name="name" id="name" />
+									</div>
+									<div class="field">
+										<label for="email">Email</label>
+										<input type="text" name="email" id="email" />
+									</div>
+									<div class="field">
+										<label for="message">Message</label>
+										<textarea name="message" id="message" rows="3"></textarea>
+									</div>
+								</div>
+								<ul class="actions">
+									<li><input type="submit" value="Send Message" /></li>
+								</ul>
+							</form>
+						</section>
+						<section class="split contact">
+							<section class="alt">
+								<h3>Address</h3>
+								<p>SECRET</p>
+							</section>
+							<section>
+								<h3>Phone</h3>
+								<p><a href="#">(000) 000-0000</a></p>
+							</section>
+							<section>
+								<h3>Email</h3>
+								<p><a href="#">wxuan7526@gamil.com</a></p>
+							</section>
+							<section>
+								<h3>Social</h3>
+								<ul class="icons alt">
+									<li><a href="#" class="icon brands alt fa-twitter"><span class="label">Twitter</span></a></li>
+									<li><a href="#" class="icon brands alt fa-facebook-f"><span class="label">Facebook</span></a></li>
+									<li><a href="#" class="icon brands alt fa-instagram"><span class="label">Instagram</span></a></li>
+									<li><a href="#" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+								</ul>
+							</section>
+						</section>
+					</footer>
+
+				<!-- Copyright -->
+					<div id="copyright">
+						<ul><li>&copy; Untitled</li><li>Design: <a href="https://html5up.net">XUAN</a></li></ul>
+					</div>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
